@@ -6,7 +6,7 @@ This repository provides a **comprehensive and practical exploration of Linear R
 
 The project focuses on building a deep understanding of regression models by implementing key algorithms **from scratch**, exploring **optimization techniques**, and performing **statistical regression analysis**.
 
-The notebooks progress from **basic regression concepts to advanced optimization methods**, helping build a solid foundation for machine learning and data science applications.
+It progresses from basic concepts to advanced techniques like **regularization**, making it a solid foundation for machine learning and data science.
 
 ---
 
@@ -38,6 +38,22 @@ The notebooks progress from **basic regression concepts to advanced optimization
 - Stochastic Gradient Descent (SGD)
 - Mini-Batch Gradient Descent
 - Performance comparison and visualization
+
+### Regularization Techniques
+- Understanding overfitting and model complexity
+- Bias-variance tradeoff
+
+### Lasso Regression (L1)
+- Feature selection capability
+- Shrinks some coefficients to zero
+
+### Ridge Regression (L2)
+- Penalizes large coefficients
+- Reduces model variance
+
+### Elastic Net
+- Combination of L1 and L2 regularization
+- Handles correlated features effectively
 
 ### Regression Analysis
 - Statistical interpretation of regression models
@@ -96,6 +112,13 @@ linear-regression/
 ├── regression_analysis.ipynb
 ├── assumptions_of_linear_regression.ipynb
 │
+├── regularization/
+│   ├── lasso_regression.ipynb
+│   ├── ridge_regression.ipynb
+│   ├── elastic_net.ipynb
+│   ├── bias_variance.ipynb
+│   └── ridge_from_scratch.ipynb
+│
 └── README.md
 ```
 ## Getting Started
@@ -134,6 +157,7 @@ jupyter notebook
 - Evaluating regression models using statistical metrics
 - Interpreting regression outputs and statistical significance
 - Diagnosing model assumptions and potential violations
+- Using regularization to prevent overfitting
 
 ---
 
@@ -146,3 +170,4 @@ Through this project I explored:
 - Comparing different gradient descent strategies
 - Understanding statistical interpretation of regression models
 - Diagnosing model assumptions and limitations
+- Regularization methods (Lasso, Ridge, Elastic Net)
